@@ -1,0 +1,2 @@
+HEADMOSH ARCHIVE 001 / Reading Edition 02
+Open index.html with the photos directory beside it. The site is static, offline, and private until hosted. No full-page photographs appear in the reading edition. Text is machine-transcribed and not fully proofread; three pages checked visually. Source image identifiers are retained. Use transcription.txt or transcription.json for subsequent editorial revision. Preserve the original source ZIP.
