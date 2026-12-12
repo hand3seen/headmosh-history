@@ -40,3 +40,11 @@ The HTML and both transcription files were updated to match the proofreading pas
 - Joined the opening continuation on printed page 8 to the August 3 entry and removed the duplicate fragment. Removed the obsolete missing-page notices from the reading edition and plain-text transcription.
 - Added the original Sartilly convoy photograph and checked caption. The online image is a reduced-resolution WebP preview embedded in an SVG wrapper; the higher-resolution crop remains in the local source package.
 - The earlier replacement crop for IMG_8476 / PHOTO 02 remains pending. The rest of the diary remains a working transcription.
+
+## Pass 8 — December 11, 2026
+
+- Manually compared printed pages 50–51 (IMG_8528 and IMG_8529) with the original photographs and restored all eleven entries, April 8–18, 1945.
+- Checked and reunited the April 7 continuation across pp. 49–50 and April 18 continuation across pp. 51–52. Removed stray OCR page heading from p. 52. Other entries on pp. 49 and 52 were not reviewed in this pass.
+- Restored all three original captions and separated the Langensetzendorf caption from the April 18 entry. Retained apparent source typescript anomalies, including ‘q jeep’ on April 9 and ‘20,00’ on April 7; no silent historical spelling or quantity corrections.
+- Marked the existing Ohrdruf photograph as sensitive and added a click-to-view content notice. Original image files otherwise unchanged.
+- Synchronized HTML, JSON and plain text. Prior revisions and the recovered August page remain intact.
