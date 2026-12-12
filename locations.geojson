@@ -1,0 +1,1373 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.1,
+          42.2
+        ]
+      },
+      "properties": {
+        "id": "w1",
+        "plate": 1,
+        "date": "1942-08-01",
+        "name": "Camp Grant / Rockford",
+        "country": "United States",
+        "source": "IMG_8453",
+        "anchor": "source-8453",
+        "sourceSpelling": "Camp Grant",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Reporting for military duty",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.76,
+          36.13
+        ]
+      },
+      "properties": {
+        "id": "w2",
+        "plate": 1,
+        "date": "1942-09",
+        "name": "Camp Butner",
+        "country": "United States",
+        "source": "IMG_8454",
+        "anchor": "source-8454",
+        "sourceSpelling": "Camp Butner",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Medical battalion training",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.05,
+          35.15
+        ]
+      },
+      "properties": {
+        "id": "w3",
+        "plate": 1,
+        "date": "1943-04",
+        "name": "Memphis",
+        "country": "United States",
+        "source": "IMG_8460",
+        "anchor": "source-8460",
+        "sourceSpelling": "Memphis",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Second Army Training Headquarters",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.33,
+          36.24
+        ]
+      },
+      "properties": {
+        "id": "w4",
+        "plate": 1,
+        "date": "1943-12",
+        "name": "Camp Tyson / Paris, Tennessee",
+        "country": "United States",
+        "source": "IMG_8461",
+        "anchor": "source-8461",
+        "sourceSpelling": "Camp Tyson",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Medical collecting company assignment",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.45,
+          40.49
+        ]
+      },
+      "properties": {
+        "id": "w5",
+        "plate": 1,
+        "date": "1944-01",
+        "name": "New Brunswick area",
+        "country": "United States",
+        "source": "IMG_8461",
+        "anchor": "source-8461",
+        "sourceSpelling": "New Brunswick",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Embarkation camp vicinity",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.57,
+          44.65
+        ]
+      },
+      "properties": {
+        "id": "w6",
+        "plate": 1,
+        "date": "1944-02",
+        "name": "Halifax",
+        "country": "Canada",
+        "source": "IMG_8462",
+        "anchor": "source-8462",
+        "sourceSpelling": "Halifax",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Atlantic crossing stop",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.99,
+          53.41
+        ]
+      },
+      "properties": {
+        "id": "w7",
+        "plate": 1,
+        "date": "1944-02",
+        "name": "Liverpool",
+        "country": "United Kingdom",
+        "source": "IMG_8468",
+        "anchor": "source-8468",
+        "sourceSpelling": "Liverpool",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Arrival in Britain",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9,
+          51.54
+        ]
+      },
+      "properties": {
+        "id": "w8",
+        "plate": 1,
+        "date": "1944-02",
+        "name": "Henley-on-Thames",
+        "country": "United Kingdom",
+        "source": "IMG_8468",
+        "anchor": "source-8468",
+        "sourceSpelling": "Henley-on-Thames",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Civilian billet",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.16,
+          53.41
+        ]
+      },
+      "properties": {
+        "id": "w9",
+        "plate": 1,
+        "date": "1944-04",
+        "name": "Stockport",
+        "country": "United Kingdom",
+        "source": "IMG_8469",
+        "anchor": "source-8469",
+        "sourceSpelling": "Stockport",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Spring billet",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.17,
+          49.42
+        ]
+      },
+      "properties": {
+        "id": "w10",
+        "plate": 2,
+        "date": "1944-06-29",
+        "name": "Utah Beach",
+        "country": "France",
+        "source": "IMG_8472",
+        "anchor": "source-8472",
+        "sourceSpelling": "Utah beach",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Diary records arriving offshore",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.17,
+          49.42
+        ]
+      },
+      "properties": {
+        "id": "w11",
+        "plate": 2,
+        "date": "1944-07-01",
+        "name": "Utah Beach / landing area",
+        "country": "France",
+        "source": "IMG_8473",
+        "anchor": "source-8473",
+        "sourceSpelling": "Left Liberty ship",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Diary records going ashore; separate from June 29",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.53,
+          49.22
+        ]
+      },
+      "properties": {
+        "id": "w12",
+        "plate": 2,
+        "date": "1944-07-28",
+        "name": "Lessay",
+        "country": "France",
+        "source": "IMG_8479",
+        "anchor": "source-8479",
+        "sourceSpelling": "Lessay",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Normandy",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.44,
+          49.05
+        ]
+      },
+      "properties": {
+        "id": "w13",
+        "plate": 2,
+        "date": "1944-07-31",
+        "name": "Coutances",
+        "country": "France",
+        "source": "IMG_8480",
+        "anchor": "source-8480",
+        "sourceSpelling": "Coutances",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Medical duty",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6,
+          48.84
+        ]
+      },
+      "properties": {
+        "id": "w14",
+        "plate": 2,
+        "date": "1944-08-02",
+        "name": "Granville",
+        "country": "France",
+        "source": "IMG_8481",
+        "anchor": "source-8481",
+        "sourceSpelling": "Granville",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Coastal town",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.46,
+          48.75
+        ]
+      },
+      "properties": {
+        "id": "w15",
+        "plate": 2,
+        "date": "1944-08-02",
+        "name": "Sartilly",
+        "country": "France",
+        "source": "IMG_8481",
+        "anchor": "source-8481",
+        "sourceSpelling": "Sartilly",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Medical duty near town",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.36,
+          48.68
+        ]
+      },
+      "properties": {
+        "id": "w16",
+        "plate": 2,
+        "date": "1944-08-03",
+        "name": "Avranches",
+        "country": "France",
+        "source": "IMG_8481",
+        "anchor": "source-8481",
+        "sourceSpelling": "Avranches",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Diary mentions the vicinity",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.51,
+          48.55
+        ]
+      },
+      "properties": {
+        "id": "w17",
+        "plate": 2,
+        "date": "1944-08-05",
+        "name": "Pontorson",
+        "country": "France",
+        "source": "IMG_8482",
+        "anchor": "source-8482",
+        "sourceSpelling": "Pontorson",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Billet vicinity",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.51,
+          48.64
+        ]
+      },
+      "properties": {
+        "id": "w18",
+        "plate": 2,
+        "date": "1944-08-11",
+        "name": "Mont-Saint-Michel",
+        "country": "France",
+        "source": "IMG_8483",
+        "anchor": "source-8483",
+        "sourceSpelling": "Mont-St. Michel",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Visit to the abbey",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.49,
+          48.39
+        ]
+      },
+      "properties": {
+        "id": "w19",
+        "plate": 2,
+        "date": "1944-08-20",
+        "name": "Brest area",
+        "country": "France",
+        "source": "IMG_8486",
+        "anchor": "source-8486",
+        "sourceSpelling": "Brest",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Medical duty near Brest, not verified city arrival",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.17,
+          48.66
+        ]
+      },
+      "properties": {
+        "id": "w20",
+        "plate": 2,
+        "date": "1944-08-23",
+        "name": "Plouescat",
+        "country": "France",
+        "source": "IMG_8486",
+        "anchor": "source-8486",
+        "sourceSpelling": "Plouescat",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Coastal visit",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.32,
+          48.57
+        ]
+      },
+      "properties": {
+        "id": "w21",
+        "plate": 2,
+        "date": "1944-09-26",
+        "name": "Lesneven",
+        "country": "France",
+        "source": "IMG_8494",
+        "anchor": "source-8494",
+        "sourceSpelling": "Lesneven",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Film screening",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.79,
+          50.13
+        ]
+      },
+      "properties": {
+        "id": "w22",
+        "plate": 3,
+        "date": "1944-10-01",
+        "name": "Houffalize",
+        "country": "Belgium",
+        "source": "IMG_8495",
+        "anchor": "source-8495",
+        "sourceSpelling": "Houffalize",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Belgian stop",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.97,
+          50.1
+        ]
+      },
+      "properties": {
+        "id": "w23",
+        "plate": 3,
+        "date": "1944-10-04",
+        "name": "Asselborn",
+        "country": "Luxembourg",
+        "source": "IMG_8495",
+        "anchor": "source-8495",
+        "sourceSpelling": "Asselborn",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Billet area",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.09,
+          50.3
+        ]
+      },
+      "properties": {
+        "id": "w24",
+        "plate": 3,
+        "date": "1944-10-10",
+        "name": "Nieder-Emmels",
+        "country": "Belgium",
+        "source": "IMG_8496",
+        "anchor": "source-8496",
+        "sourceSpelling": "Nieder Emmels",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Schoolhouse quarters",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.72,
+          50
+        ]
+      },
+      "properties": {
+        "id": "w25",
+        "plate": 3,
+        "date": "1944-10-13",
+        "name": "Bastogne",
+        "country": "Belgium",
+        "source": "IMG_8497",
+        "anchor": "source-8497",
+        "sourceSpelling": "Bastogne",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Visit on pass",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.72,
+          50
+        ]
+      },
+      "properties": {
+        "id": "w26",
+        "plate": 3,
+        "date": "1944-12-20",
+        "name": "Bastogne",
+        "country": "Belgium",
+        "source": "IMG_8508",
+        "anchor": "source-8508",
+        "sourceSpelling": "Bastogne",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Detached medical duty",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.64,
+          49.97
+        ]
+      },
+      "properties": {
+        "id": "w27",
+        "plate": 3,
+        "date": "1944-12-21",
+        "name": "Sibret",
+        "country": "Belgium",
+        "source": "IMG_8508",
+        "anchor": "source-8508",
+        "sourceSpelling": "Sibret",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Ardennes medical service",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.17,
+          49.72
+        ]
+      },
+      "properties": {
+        "id": "w28",
+        "plate": 3,
+        "date": "1944-12-22",
+        "name": "Muno",
+        "country": "Belgium",
+        "source": "IMG_8509",
+        "anchor": "source-8509",
+        "sourceSpelling": "Muno",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Diary records reaching this area",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.08,
+          49.61
+        ]
+      },
+      "properties": {
+        "id": "w29",
+        "plate": 3,
+        "date": "1944-12-26",
+        "name": "Mouzon",
+        "country": "France",
+        "source": "IMG_8510",
+        "anchor": "source-8510",
+        "sourceSpelling": "Monzon",
+        "confidence": "provisional",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Modern place-name interpretation",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.66,
+          49.95
+        ]
+      },
+      "properties": {
+        "id": "w30",
+        "plate": 3,
+        "date": "1945-01-16",
+        "name": "Gérimont",
+        "country": "Belgium",
+        "source": "IMG_8513",
+        "anchor": "source-8513",
+        "sourceSpelling": "Gerimont",
+        "confidence": "provisional",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Monastery location needs precise identification",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.02,
+          50.12
+        ]
+      },
+      "properties": {
+        "id": "w31",
+        "plate": 3,
+        "date": "1945-02-07",
+        "name": "Holler",
+        "country": "Luxembourg",
+        "source": "IMG_8517",
+        "anchor": "source-8517",
+        "sourceSpelling": "Holler",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Winter quarters",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.29,
+          50.24
+        ]
+      },
+      "properties": {
+        "id": "w32",
+        "plate": 4,
+        "date": "1945-03-08",
+        "name": "Bleialf",
+        "country": "Germany",
+        "source": "IMG_8522",
+        "anchor": "source-8522",
+        "sourceSpelling": "Bleialf",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Medical duty",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.73,
+          50.25
+        ]
+      },
+      "properties": {
+        "id": "w33",
+        "plate": 4,
+        "date": "1945-03-09",
+        "name": "Hohenfels-Essingen",
+        "country": "Germany",
+        "source": "IMG_8522",
+        "anchor": "source-8522",
+        "sourceSpelling": "Hohenfels",
+        "confidence": "provisional",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Likely Eifel locality; confirm",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.16,
+          50.4
+        ]
+      },
+      "properties": {
+        "id": "w34",
+        "plate": 4,
+        "date": "1945-03-15",
+        "name": "Volkesfeld",
+        "country": "Germany",
+        "source": "IMG_8523",
+        "anchor": "source-8523",
+        "sourceSpelling": "Volkesfeld",
+        "confidence": "provisional",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Modern locality inferred from draft",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.06,
+          50.38
+        ]
+      },
+      "properties": {
+        "id": "w35",
+        "plate": 4,
+        "date": "1945-04-04",
+        "name": "Limburg an der Lahn",
+        "country": "Germany",
+        "source": "IMG_8527",
+        "anchor": "source-8527",
+        "sourceSpelling": "Limburg",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Medical duty",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.68,
+          50.55
+        ]
+      },
+      "properties": {
+        "id": "w36",
+        "plate": 4,
+        "date": "1945-04-05",
+        "name": "Fulda",
+        "country": "Germany",
+        "source": "IMG_8527",
+        "anchor": "source-8527",
+        "sourceSpelling": "Fuldn",
+        "confidence": "provisional",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "OCR place-name interpretation",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2,
+          50.92
+        ]
+      },
+      "properties": {
+        "id": "w37",
+        "plate": 4,
+        "date": "1945-04-09",
+        "name": "Marksuhl",
+        "country": "Germany",
+        "source": "IMG_8528",
+        "anchor": "source-8528",
+        "sourceSpelling": "Marksuhl",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Chateau billet",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.32,
+          50.98
+        ]
+      },
+      "properties": {
+        "id": "w38",
+        "plate": 4,
+        "date": "1945-04-10",
+        "name": "Eisenach",
+        "country": "Germany",
+        "source": "IMG_8528",
+        "anchor": "source-8528",
+        "sourceSpelling": "Eisenach",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Patient transfer",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.73,
+          50.83
+        ]
+      },
+      "properties": {
+        "id": "w39",
+        "plate": 4,
+        "date": "1945-04-14",
+        "name": "Ohrdruf",
+        "country": "Germany",
+        "source": "IMG_8529",
+        "anchor": "source-8529",
+        "sourceSpelling": "Ohrdruf",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Witness to aftermath of Nazi crimes; marker is town, not camp site",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.72,
+          50.95
+        ]
+      },
+      "properties": {
+        "id": "w40",
+        "plate": 4,
+        "date": "1945-04-17",
+        "name": "Gotha",
+        "country": "Germany",
+        "source": "IMG_8529",
+        "anchor": "source-8529",
+        "sourceSpelling": "Gotha",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Medical duty",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.09,
+          50.68
+        ]
+      },
+      "properties": {
+        "id": "w41",
+        "plate": 4,
+        "date": "1945-04-19",
+        "name": "Langenwetzendorf",
+        "country": "Germany",
+        "source": "IMG_8530",
+        "anchor": "source-8530",
+        "sourceSpelling": "Langenwetzendorf",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Civilian house used as quarters",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2,
+          50.92
+        ]
+      },
+      "properties": {
+        "id": "w42",
+        "plate": 4,
+        "date": "1945-05-13",
+        "name": "Marksuhl",
+        "country": "Germany",
+        "source": "IMG_8533",
+        "anchor": "source-8533",
+        "sourceSpelling": "Marksuhl",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Reference to return area; movement date not established",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.08,
+          49.45
+        ]
+      },
+      "properties": {
+        "id": "w43",
+        "plate": 5,
+        "date": "1945-07-02",
+        "name": "Nuremberg",
+        "country": "Germany",
+        "source": "IMG_8547",
+        "anchor": "source-8547",
+        "sourceSpelling": "Nurenberg",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Travel toward Bavaria",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1,
+          49.02
+        ]
+      },
+      "properties": {
+        "id": "w44",
+        "plate": 5,
+        "date": "1945-07-03",
+        "name": "Regensburg",
+        "country": "Germany",
+        "source": "IMG_8547",
+        "anchor": "source-8547",
+        "sourceSpelling": "Regensburg",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Arrival recorded in July 2 entry, after midnight",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.82,
+          48.9
+        ]
+      },
+      "properties": {
+        "id": "w45",
+        "plate": 5,
+        "date": "1945-07-04",
+        "name": "Weltenburg Abbey",
+        "country": "Germany",
+        "source": "IMG_8547",
+        "anchor": "source-8547",
+        "sourceSpelling": "Weltenburg",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Monastery billet on the Danube",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.87,
+          48.92
+        ]
+      },
+      "properties": {
+        "id": "w46",
+        "plate": 5,
+        "date": "1945-07-14",
+        "name": "Kelheim",
+        "country": "Germany",
+        "source": "IMG_8550",
+        "anchor": "source-8550",
+        "sourceSpelling": "Kelheim",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Evening show",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9,
+          48.37
+        ]
+      },
+      "properties": {
+        "id": "w47",
+        "plate": 5,
+        "date": "1945-07-30",
+        "name": "Augsburg",
+        "country": "Germany",
+        "source": "IMG_8553",
+        "anchor": "source-8553",
+        "sourceSpelling": "Augsburg",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Rail journey",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.99,
+          48.4
+        ]
+      },
+      "properties": {
+        "id": "w48",
+        "plate": 5,
+        "date": "1945-07-30",
+        "name": "Ulm",
+        "country": "Germany",
+        "source": "IMG_8553",
+        "anchor": "source-8553",
+        "sourceSpelling": "Ulm",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Rail journey",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4,
+          49.01
+        ]
+      },
+      "properties": {
+        "id": "w49",
+        "plate": 5,
+        "date": "1945-07-30",
+        "name": "Karlsruhe",
+        "country": "Germany",
+        "source": "IMG_8553",
+        "anchor": "source-8553",
+        "sourceSpelling": "Karlsrube",
+        "confidence": "provisional",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "OCR place-name interpretation",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.75,
+          48.58
+        ]
+      },
+      "properties": {
+        "id": "w50",
+        "plate": 5,
+        "date": "1945-07-30",
+        "name": "Strasbourg",
+        "country": "France",
+        "source": "IMG_8553",
+        "anchor": "source-8553",
+        "sourceSpelling": "Strassburg",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Rail journey",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.18,
+          48.69
+        ]
+      },
+      "properties": {
+        "id": "w51",
+        "plate": 5,
+        "date": "1945-07-30",
+        "name": "Nancy",
+        "country": "France",
+        "source": "IMG_8553",
+        "anchor": "source-8553",
+        "sourceSpelling": "Nancy",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Rail journey",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.44,
+          43.6
+        ]
+      },
+      "properties": {
+        "id": "w52",
+        "plate": 5,
+        "date": "1945-08-07",
+        "name": "Toulouse",
+        "country": "France",
+        "source": "IMG_8554",
+        "anchor": "source-8554",
+        "sourceSpelling": "Toulouse",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Rail journey",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3,
+          43.18
+        ]
+      },
+      "properties": {
+        "id": "w53",
+        "plate": 5,
+        "date": "1945-08-07",
+        "name": "Narbonne",
+        "country": "France",
+        "source": "IMG_8554",
+        "anchor": "source-8554",
+        "sourceSpelling": "Rarbonne",
+        "confidence": "provisional",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "OCR place-name interpretation",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35,
+          43.46
+        ]
+      },
+      "properties": {
+        "id": "w54",
+        "plate": 5,
+        "date": "1945-08-08",
+        "name": "Camp Calas area",
+        "country": "France",
+        "source": "IMG_8554",
+        "anchor": "source-8554",
+        "sourceSpelling": "Calais",
+        "confidence": "provisional",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Likely staging camp near Marseille; source spelling unresolved",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37,
+          43.3
+        ]
+      },
+      "properties": {
+        "id": "w55",
+        "plate": 5,
+        "date": "1945-08-11",
+        "name": "Marseille",
+        "country": "France",
+        "source": "IMG_8555",
+        "anchor": "source-8555",
+        "sourceSpelling": "Marseille",
+        "confidence": "place",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Departure for America",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.35,
+          36.14
+        ]
+      },
+      "properties": {
+        "id": "w56",
+        "plate": 5,
+        "date": "1945-08-13",
+        "name": "Gibraltar",
+        "country": "Gibraltar",
+        "source": "IMG_8555",
+        "anchor": "source-8555",
+        "sourceSpelling": "Gibralter",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Observed coastline, not a landing",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5,
+          37.13
+        ]
+      },
+      "properties": {
+        "id": "w57",
+        "plate": 5,
+        "date": "1945-08-21",
+        "name": "Camp Patrick Henry / Newport News",
+        "country": "United States",
+        "source": "IMG_8556",
+        "anchor": "source-8556",
+        "sourceSpelling": "Camp Patrick Henry",
+        "confidence": "region",
+        "evidence": "Matched in current transcription (not necessarily proofread)",
+        "note": "Arrival home",
+        "coordinatePrecision": "Approximate modern locality, not independently geocoded or historic position"
+      }
+    }
+  ]
+}
