@@ -1,0 +1,90 @@
+[
+  {
+    "plate": 2,
+    "date": "1944-06-06",
+    "title": "D-Day",
+    "summary": "Allied landings in Normandy begin.",
+    "url": "https://www.nationalww2museum.org/war/topics/d-day-and-normandy-campaign",
+    "publisher": "National WWII Museum"
+  },
+  {
+    "plate": 2,
+    "date": "1944-07-25",
+    "title": "Operation Cobra",
+    "summary": "US forces break through the Normandy front.",
+    "url": "https://www.nationalww2museum.org/war/topics/d-day-and-normandy-campaign",
+    "publisher": "National WWII Museum"
+  },
+  {
+    "plate": 2,
+    "date": "1944-09-19",
+    "title": "Brest surrenders",
+    "summary": "German forces at Brest surrender after the siege.",
+    "url": "https://www.nationalww2museum.org/war/articles/fortress-brest-assualt-1944",
+    "publisher": "National WWII Museum"
+  },
+  {
+    "plate": 3,
+    "date": "1944-12-16",
+    "title": "Battle of the Bulge begins",
+    "summary": "German offensive in the Ardennes.",
+    "url": "https://www.army.mil/botb/index.html",
+    "publisher": "US Army"
+  },
+  {
+    "plate": 3,
+    "date": "1944-12-26",
+    "title": "Bastogne relieved",
+    "summary": "The encirclement is broken; fighting continues.",
+    "url": "https://achh.army.mil/history/book-wwii-bulge-garandchap-files-garandchap/",
+    "publisher": "US Army Medical History"
+  },
+  {
+    "plate": 3,
+    "date": "1945-01-25",
+    "title": "Battle of the Bulge ends",
+    "summary": "US Army chronology dates the conclusion to January 25.",
+    "url": "https://www.army.mil/botb/index.html",
+    "publisher": "US Army"
+  },
+  {
+    "plate": 4,
+    "date": "1945-04-04",
+    "title": "Ohrdruf liberated",
+    "summary": "US troops liberate the Buchenwald subcamp.",
+    "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/liberation-of-ohrdruf",
+    "publisher": "US Holocaust Memorial Museum"
+  },
+  {
+    "plate": 4,
+    "date": "1945-04-12",
+    "title": "Ohrdruf inspection",
+    "summary": "Eisenhower, Patton and Bradley visit the camp.",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/ohrdruf",
+    "publisher": "US Holocaust Memorial Museum"
+  },
+  {
+    "plate": 4,
+    "date": "1945-05-08",
+    "title": "Victory in Europe",
+    "summary": "Germany’s military surrender takes effect.",
+    "url": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+    "publisher": "US National Archives"
+  },
+  {
+    "plate": 5,
+    "date": "1945-08-14",
+    "title": "Japan surrender announced",
+    "summary": "President Truman announces Japan’s acceptance of surrender terms in Washington.",
+    "url": "https://www.trumanlibrary.gov/library/public-papers/100/presidents-news-conference",
+    "publisher": "Truman Library"
+  },
+  {
+    "plate": 5,
+    "date": "1945-09-02",
+    "title": "Formal Japanese surrender",
+    "summary": "The surrender instrument is signed after Jameson’s diary ends.",
+    "url": "https://www.archives.gov/milestone-documents/surrender-of-japan",
+    "publisher": "US National Archives"
+  }
+]
