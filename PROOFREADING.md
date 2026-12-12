@@ -33,3 +33,10 @@ All other text is unchanged and still requires source comparison.
 ## Repository update
 
 The HTML and both transcription files were updated to match the proofreading pass 6 package on December 11, 2026. The photo replacement remains pending. The transcription is still a working edition.
+
+## Pass 7 — December 11, 2026
+
+- Recovered printed page 7 (assigned source ID IMG_8481) from the family-supplied image. Visually transcribed August 1–3, preserving the bracketed note and original wording.
+- Joined the opening continuation on printed page 8 to the August 3 entry and removed the duplicate fragment. Removed the obsolete missing-page notices from the reading edition and plain-text transcription.
+- Added the original Sartilly convoy photograph and checked caption. The online image is a reduced-resolution WebP preview embedded in an SVG wrapper; the higher-resolution crop remains in the local source package.
+- The earlier replacement crop for IMG_8476 / PHOTO 02 remains pending. The rest of the diary remains a working transcription.
