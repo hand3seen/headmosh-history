@@ -1,0 +1,601 @@
+{
+  "version": "0.1",
+  "source": "Current diary transcription, proofreading pass 8",
+  "method": "Selected names, not exhaustive. References are text matches and may include different individuals or OCR errors. No facial identification or verified biographies.",
+  "people": [
+    {
+      "id": "p1",
+      "name": "Clifford Rowley",
+      "group": "Military colleagues",
+      "note": "Lieutenant in photograph captions; recurring colleague. Full name appears in the draft archive.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8470",
+          "anchor": "source-8470"
+        },
+        {
+          "source": "IMG_8477",
+          "anchor": "source-8477"
+        },
+        {
+          "source": "IMG_8481",
+          "anchor": "source-8481"
+        },
+        {
+          "source": "IMG_8486",
+          "anchor": "source-8486"
+        },
+        {
+          "source": "IMG_8487",
+          "anchor": "source-8487"
+        },
+        {
+          "source": "IMG_8488",
+          "anchor": "source-8488"
+        },
+        {
+          "source": "IMG_8493",
+          "anchor": "source-8493"
+        },
+        {
+          "source": "IMG_8496",
+          "anchor": "source-8496"
+        },
+        {
+          "source": "IMG_8497",
+          "anchor": "source-8497"
+        },
+        {
+          "source": "IMG_8498",
+          "anchor": "source-8498"
+        },
+        {
+          "source": "IMG_8500",
+          "anchor": "source-8500"
+        },
+        {
+          "source": "IMG_8501",
+          "anchor": "source-8501"
+        },
+        {
+          "source": "IMG_8507",
+          "anchor": "source-8507"
+        },
+        {
+          "source": "IMG_8513",
+          "anchor": "source-8513"
+        },
+        {
+          "source": "IMG_8517",
+          "anchor": "source-8517"
+        },
+        {
+          "source": "IMG_8518",
+          "anchor": "source-8518"
+        },
+        {
+          "source": "IMG_8522",
+          "anchor": "source-8522"
+        },
+        {
+          "source": "IMG_8524",
+          "anchor": "source-8524"
+        },
+        {
+          "source": "IMG_8525",
+          "anchor": "source-8525"
+        },
+        {
+          "source": "IMG_8526",
+          "anchor": "source-8526"
+        },
+        {
+          "source": "IMG_8528",
+          "anchor": "source-8528"
+        },
+        {
+          "source": "IMG_8532",
+          "anchor": "source-8532"
+        },
+        {
+          "source": "IMG_8533",
+          "anchor": "source-8533"
+        },
+        {
+          "source": "IMG_8544",
+          "anchor": "source-8544"
+        },
+        {
+          "source": "IMG_8547",
+          "anchor": "source-8547"
+        },
+        {
+          "source": "IMG_8551",
+          "anchor": "source-8551"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Eddy Wydra",
+      "group": "Military colleagues",
+      "note": "Named in the group photograph caption and in medical-duty entries.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8470",
+          "anchor": "source-8470"
+        },
+        {
+          "source": "IMG_8487",
+          "anchor": "source-8487"
+        },
+        {
+          "source": "IMG_8492",
+          "anchor": "source-8492"
+        },
+        {
+          "source": "IMG_8509",
+          "anchor": "source-8509"
+        },
+        {
+          "source": "IMG_8511",
+          "anchor": "source-8511"
+        },
+        {
+          "source": "IMG_8514",
+          "anchor": "source-8514"
+        },
+        {
+          "source": "IMG_8519",
+          "anchor": "source-8519"
+        },
+        {
+          "source": "IMG_8520",
+          "anchor": "source-8520"
+        },
+        {
+          "source": "IMG_8523",
+          "anchor": "source-8523"
+        },
+        {
+          "source": "IMG_8525",
+          "anchor": "source-8525"
+        },
+        {
+          "source": "IMG_8529",
+          "anchor": "source-8529"
+        },
+        {
+          "source": "IMG_8531",
+          "anchor": "source-8531"
+        },
+        {
+          "source": "IMG_8535",
+          "anchor": "source-8535"
+        },
+        {
+          "source": "IMG_8536",
+          "anchor": "source-8536"
+        },
+        {
+          "source": "IMG_8537",
+          "anchor": "source-8537"
+        },
+        {
+          "source": "IMG_8550",
+          "anchor": "source-8550"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Kramer",
+      "group": "Military colleagues",
+      "note": "Medical colleague; given name not established from the diary.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8502",
+          "anchor": "source-8502"
+        },
+        {
+          "source": "IMG_8504",
+          "anchor": "source-8504"
+        },
+        {
+          "source": "IMG_8509",
+          "anchor": "source-8509"
+        },
+        {
+          "source": "IMG_8518",
+          "anchor": "source-8518"
+        },
+        {
+          "source": "IMG_8521",
+          "anchor": "source-8521"
+        },
+        {
+          "source": "IMG_8530",
+          "anchor": "source-8530"
+        },
+        {
+          "source": "IMG_8531",
+          "anchor": "source-8531"
+        },
+        {
+          "source": "IMG_8533",
+          "anchor": "source-8533"
+        },
+        {
+          "source": "IMG_8537",
+          "anchor": "source-8537"
+        },
+        {
+          "source": "IMG_8549",
+          "anchor": "source-8549"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Mathew Bury",
+      "group": "Military colleagues",
+      "note": "Name as transcribed in the group caption; Burty is a variant reported in the later company account.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8470",
+          "anchor": "source-8470"
+        },
+        {
+          "source": "IMG_8509",
+          "anchor": "source-8509"
+        },
+        {
+          "source": "IMG_8510",
+          "anchor": "source-8510"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "Dance",
+      "group": "Military colleagues",
+      "note": "Referenced alongside Bury; full identity requires verification.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8509",
+          "anchor": "source-8509"
+        },
+        {
+          "source": "IMG_8510",
+          "anchor": "source-8510"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "name": "Lt. Col. Paton",
+      "group": "Military colleagues",
+      "note": "Named in December 21 entry; not General Patton.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8508",
+          "anchor": "source-8508"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "Col. Scheele",
+      "group": "Military colleagues",
+      "note": "Recurring officer named in the diary.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8473",
+          "anchor": "source-8473"
+        },
+        {
+          "source": "IMG_8487",
+          "anchor": "source-8487"
+        },
+        {
+          "source": "IMG_8508",
+          "anchor": "source-8508"
+        },
+        {
+          "source": "IMG_8509",
+          "anchor": "source-8509"
+        },
+        {
+          "source": "IMG_8514",
+          "anchor": "source-8514"
+        },
+        {
+          "source": "IMG_8524",
+          "anchor": "source-8524"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "name": "Col. Eckhart",
+      "group": "Military colleagues",
+      "note": "Draft spelling varies; identification not yet verified.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8507",
+          "anchor": "source-8507"
+        },
+        {
+          "source": "IMG_8514",
+          "anchor": "source-8514"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "name": "Capt. Wesley Davis",
+      "group": "Military colleagues",
+      "note": "Named in group caption; accompanies Jameson on visits.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8470",
+          "anchor": "source-8470"
+        },
+        {
+          "source": "IMG_8483",
+          "anchor": "source-8483"
+        },
+        {
+          "source": "IMG_8485",
+          "anchor": "source-8485"
+        },
+        {
+          "source": "IMG_8486",
+          "anchor": "source-8486"
+        },
+        {
+          "source": "IMG_8489",
+          "anchor": "source-8489"
+        },
+        {
+          "source": "IMG_8492",
+          "anchor": "source-8492"
+        },
+        {
+          "source": "IMG_8500",
+          "anchor": "source-8500"
+        },
+        {
+          "source": "IMG_8502",
+          "anchor": "source-8502"
+        },
+        {
+          "source": "IMG_8512",
+          "anchor": "source-8512"
+        },
+        {
+          "source": "IMG_8513",
+          "anchor": "source-8513"
+        },
+        {
+          "source": "IMG_8525",
+          "anchor": "source-8525"
+        },
+        {
+          "source": "IMG_8526",
+          "anchor": "source-8526"
+        },
+        {
+          "source": "IMG_8531",
+          "anchor": "source-8531"
+        },
+        {
+          "source": "IMG_8545",
+          "anchor": "source-8545"
+        },
+        {
+          "source": "IMG_8551",
+          "anchor": "source-8551"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "Watov",
+      "group": "Military colleagues",
+      "note": "Recurring colleague; spelling and identity need confirmation.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8480",
+          "anchor": "source-8480"
+        },
+        {
+          "source": "IMG_8485",
+          "anchor": "source-8485"
+        },
+        {
+          "source": "IMG_8491",
+          "anchor": "source-8491"
+        },
+        {
+          "source": "IMG_8494",
+          "anchor": "source-8494"
+        },
+        {
+          "source": "IMG_8502",
+          "anchor": "source-8502"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "Harold Smuckler",
+      "group": "Military colleagues",
+      "note": "Named in group caption and medical duty entries.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8470",
+          "anchor": "source-8470"
+        },
+        {
+          "source": "IMG_8487",
+          "anchor": "source-8487"
+        },
+        {
+          "source": "IMG_8502",
+          "anchor": "source-8502"
+        },
+        {
+          "source": "IMG_8507",
+          "anchor": "source-8507"
+        },
+        {
+          "source": "IMG_8513",
+          "anchor": "source-8513"
+        },
+        {
+          "source": "IMG_8521",
+          "anchor": "source-8521"
+        },
+        {
+          "source": "IMG_8527",
+          "anchor": "source-8527"
+        },
+        {
+          "source": "IMG_8528",
+          "anchor": "source-8528"
+        },
+        {
+          "source": "IMG_8539",
+          "anchor": "source-8539"
+        },
+        {
+          "source": "IMG_8545",
+          "anchor": "source-8545"
+        },
+        {
+          "source": "IMG_8549",
+          "anchor": "source-8549"
+        },
+        {
+          "source": "IMG_8550",
+          "anchor": "source-8550"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "Capt. John Conley",
+      "group": "Military colleagues",
+      "note": "Named in December 22 draft; independent identity verification pending.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8509",
+          "anchor": "source-8509"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Dugald MacIntyre",
+      "group": "Medical connections",
+      "note": "Described by Jameson as a close friend and classmate.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8487",
+          "anchor": "source-8487"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "Sister Anne Marie",
+      "group": "Civilian connections",
+      "note": "Mentioned in connection with a parcel and Muno; details require source review.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8537",
+          "anchor": "source-8537"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "Mrs. Roehl",
+      "group": "Civilian connections",
+      "note": "Appears in a difficult-to-read passage associated with the Danube region; biography not inferred.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8550",
+          "anchor": "source-8550"
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "Dr. Frances Brenneche",
+      "group": "Personal connections",
+      "note": "Named as a sender of a Christmas parcel; spelling pending review.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8509",
+          "anchor": "source-8509"
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "Bob Hutchinson",
+      "group": "Personal connections",
+      "note": "Named as a sender of a Christmas parcel.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8509",
+          "anchor": "source-8509"
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "name": "House",
+      "group": "Military colleagues",
+      "note": "Surname in medical-team and travel references; given name unknown.",
+      "status": "Working identification",
+      "refs": [
+        {
+          "source": "IMG_8486",
+          "anchor": "source-8486"
+        },
+        {
+          "source": "IMG_8487",
+          "anchor": "source-8487"
+        },
+        {
+          "source": "IMG_8508",
+          "anchor": "source-8508"
+        },
+        {
+          "source": "IMG_8553",
+          "anchor": "source-8553"
+        }
+      ]
+    }
+  ]
+}
