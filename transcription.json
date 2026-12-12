@@ -29,84 +29,79 @@
     "photos": [
       {
         "file": "8454-01.webp",
-        "caption": "1943. Tennessee maneuvers. Free",
-        "sensitive": false
+        "caption": "Jan-Mar, 1943. Tennessee maneuvers. Free cigarettes. I could drive this monster!",
+        "sensitive": false,
+        "checked": true
       }
     ],
     "paras": [
       {
-        "text": "= i Ma ee SR SS we =) ee TY oak ‘xp",
-        "uncertain": true
-      },
-      {
-        "text": "Pigg produced our designation of the Pigg Military Institute. It acquainted with three men from Cleveland and one of them will be mentioned later.",
+        "text": "Pigg produced our designation of the Pigg Military Institute. I became well acquainted with three men from Cleveland and one of them will be mentioned later.",
         "uncertain": false
       },
       {
-        "text": "In early September some of us were transferred to Camp Butner, near Durham, North Carolina, where the 60th Medical Battalion was being organized My job was C.O. of a collecting company until I accidentally stepped into a roadside hole and had an ankle fracture. This meant thirteen weeks in the station hospital where I grew to feel like the forgotten man. Convalescent leaves were not granted although I had two weeks to go to Michigan at Christmas time. Jan-Mar, cigarettes. I could drive this monster! Twenty five mile hikes with full pack were in order when ] returned to the unit at Camp Butner. At the end of these I felt devoid of legs from the knees down. Tennessee Maneuvers followed for several weeks and this was no picnic.",
+        "text": "In early September some of us were transferred to Camp Butner, near Durham, North Carolina, where the 60th Medical Battalion was being organized. My job was C.O. of a collecting company until I accidentally stepped into a roadside hole and had an ankle fracture. This meant thirteen weeks in the station hospital where I grew to feel like the forgotten man. Convalescent leaves were not granted although I had two weeks to go to Michigan at Christmas time.",
+        "uncertain": false
+      },
+      {
+        "text": "Twenty five mile hikes with full pack were in order when I returned to the unit at Camp Butner. At the end of these I felt devoid of legs from the knees down. Tennessee Maneuvers followed for several weeks and this was no picnic.",
         "uncertain": false
       }
     ],
     "plate": false,
-    "words": 165,
-    "uncertain": 7
+    "words": 148,
+    "uncertain": 0,
+    "checked": true
   },
   {
     "id": 8455,
     "photos": [
       {
         "file": "8455-01.webp",
-        "caption": "Butner, N.C.",
-        "sensitive": false
+        "caption": "Camp Butner, N.C.",
+        "sensitive": false,
+        "checked": true
       },
       {
         "file": "8455-02.webp",
-        "caption": "",
-        "sensitive": false
+        "caption": "Camp Grant, Ill.",
+        "sensitive": false,
+        "checked": true
       },
       {
         "file": "8455-03.webp",
-        "caption": "Co. D 60th Med. Bn. Jillison in light uniform",
-        "sensitive": false
+        "caption": "Co. D 60th Med. Bn. Jillison in light uniform had been with Barnum and Bailey. He set up the tent!",
+        "sensitive": false,
+        "checked": true
       }
     ],
-    "paras": [
-      {
-        "text": "Camp",
-        "uncertain": false
-      },
-      {
-        "text": "had been with Barnum and Bailey. He set up the tent!",
-        "uncertain": false
-      }
-    ],
+    "paras": [],
     "plate": true,
-    "words": 12,
-    "uncertain": 0
+    "words": 0,
+    "uncertain": 0,
+    "checked": true
   },
   {
     "id": 8456,
     "photos": [
       {
         "file": "8456-01.webp",
-        "caption": "",
-        "sensitive": false
+        "caption": "Bivouac outside Camp Butner. Co. C men.",
+        "sensitive": false,
+        "checked": true
       },
       {
         "file": "8456-02.webp",
-        "caption": "",
-        "sensitive": false
+        "caption": "Tenn. maneuvers 1943. Lafayette, TN. Motor pool crew.",
+        "sensitive": false,
+        "checked": true
       }
     ],
-    "paras": [
-      {
-        "text": "Tenn. maneuvers 1943. Lafayette, TN. Motor pool crew.",
-        "uncertain": false
-      }
-    ],
+    "paras": [],
     "plate": true,
-    "words": 8,
-    "uncertain": 0
+    "words": 0,
+    "uncertain": 0,
+    "checked": true
   },
   {
     "id": 8457,
@@ -199,13 +194,14 @@
     "photos": [
       {
         "file": "8460-01.webp",
-        "caption": "",
-        "sensitive": false
+        "caption": "October, 1943. Time off duty with the dental officer.",
+        "sensitive": false,
+        "checked": true
       }
     ],
     "paras": [
       {
-        "text": "In April, 1943 Jack Perkins, whom I had known at Camp Grant arranged for my transfer to Second Army Training Headqua: rters at Memphis, Tenn. This was luxury and the duties light. We lived together with a nice family and met prominent people. An Army uniform helped.",
+        "text": "In April, 1943 Jack Perkins, whom I had known at Camp Grant, arranged for my transfer to Second Army Training Headquarters at Memphis, Tenn. This was luxury and the duties light. We lived together with a nice family and met prominent people. An Army uniform helped.",
         "uncertain": false
       },
       {
@@ -213,21 +209,23 @@
         "uncertain": false
       },
       {
-        "text": "Jack Perkins wanted me to ask duty with a hospital unit when it became obvious that I would not return to the October, 1943. Time off duty with dental eniab oes. 60th Bn. My decision to let events take their own course probably put me in more dangerous situations but gave opportunity to see more of England, Belgium, France and Germany than w have been possible belonging to a hospital staff.",
-        "uncertain": true
+        "text": "Jack Perkins wanted me to ask for duty with a hospital unit when it became obvious that I would not return to the 60th Bn. My decision to let events take their own course probably put me in more dangerous situations but gave me the opportunity to see more of England, Belgium, France and Germany than would have been possible belonging to a hospital staff.",
+        "uncertain": false
       }
     ],
     "plate": false,
-    "words": 154,
-    "uncertain": 2
+    "words": 147,
+    "uncertain": 0,
+    "checked": true
   },
   {
     "id": 8461,
     "photos": [
       {
         "file": "8461-01.webp",
-        "caption": "",
-        "sensitive": false
+        "caption": "December 15, 1943. Folks drove me to Camp Tyson following short leave from 2nd Army HQ.",
+        "sensitive": false,
+        "checked": true
       }
     ],
     "paras": [
@@ -236,17 +234,18 @@
         "uncertain": false
       },
       {
-        "text": "In January, 1944 we spent a December 15, 1943. Folks drove me to month at an embarkation camp near Camp Tyson following short leave from 2nd Army HQ. New Brunswick, N.J. awaiting departure. Many trips into New York City were possible where I watched the Rockettes, saw Sonja Heine skate, rode ferries, visited Grand Rapids friends, etc., without knowing that Doreen Taylor was dancing with her boy friends to the music of Guy Lombardo at the Waldorf!",
+        "text": "In January, 1944 we spent a month at an embarkation camp near New Brunswick, N.J. awaiting departure. Many trips into New York City were possible where I watched the Rockettes, saw Sonja Heine skate, rode ferries, visited Grand Rapids friends, etc., without knowing that Doreen Taylor was dancing with her boy friends to the music of Guy Lombardo at the Waldorf!",
         "uncertain": false
       },
       {
-        "text": "In mid-February we boarded an English hospital ship of 10,000 tons had been outfitted at the Todd shipbuilding works. The 34th Evac. Hospital",
-        "uncertain": true
+        "text": "In mid-February we boarded an English hospital ship of 10,000 tons which had been outfitted at the Todd shipbuilding works. The 34th Evac. Hospital was",
+        "uncertain": false
       }
     ],
     "plate": false,
-    "words": 165,
-    "uncertain": 1
+    "words": 151,
+    "uncertain": 0,
+    "checked": true
   },
   {
     "id": 8462,
@@ -366,8 +365,9 @@
     "photos": [
       {
         "file": "8468-01.webp",
-        "caption": "",
-        "sensitive": false
+        "caption": "Bridge across the Thames at Henley. Church in background.",
+        "sensitive": false,
+        "checked": true
       }
     ],
     "paras": [
@@ -376,17 +376,14 @@
         "uncertain": false
       },
       {
-        "text": "We arrived after dark at Liverpool and spent the night traveling by train to Henley-on-Thames where birds were singing at daylight and I saw roses",
-        "uncertain": false
-      },
-      {
-        "text": "Bridge across the Thames at Henley. Church in background. blooming. My billet was in the home of a naval officer’s widow who never stopped smoking cigarettes. Her gift for me was a secret trip by train into \"off limits\" London, lunch at the Clarendon and a few hours with a cabby to important points in the city, She was to hear of her prisoner son from another prisoner who had escaped out of France,",
+        "text": "We arrived after dark at Liverpool and spent the night traveling by train to Henley-on-Thames where birds were singing at daylight and I saw roses blooming. My billet was in the home of a naval officer’s widow who never stopped smoking cigarettes. Her gift for me was a secret trip by train into \"off limits\" London, lunch at the Clarendon and a few hours with a cabby to important points in the city. She was to hear of her prisoner son from another prisoner who had escaped out of France.",
         "uncertain": false
       }
     ],
     "plate": false,
-    "words": 123,
-    "uncertain": 0
+    "words": 114,
+    "uncertain": 0,
+    "checked": true
   },
   {
     "id": 8469,
@@ -582,40 +579,35 @@
     "photos": [
       {
         "file": "8476-01.webp",
-        "caption": "1 to 12. 10 in 1 rations with Lt.",
-        "sensitive": false
+        "caption": "Hauteville, France--July 1 to 12. Eating 10 in 1 rations with Lt. Schadler and Watov.",
+        "sensitive": false,
+        "checked": true
       },
       {
         "file": "8476-02.webp",
-        "caption": "",
-        "sensitive": false
+        "caption": "July 12, 1944. Bomb crater. Donovan was instantly killed here.",
+        "sensitive": false,
+        "checked": true
       }
     ],
     "paras": [
       {
-        "text": "page",
+        "text": "7/10 Rain",
         "uncertain": false
       },
       {
-        "text": "0 Rain",
+        "text": "7/11 Went for first of our type B rations though we had them thru’ ECA Co to eat. Washed some clothes. Made dispensary box. Fowler brought bottle of cognac. Bombing by plane causing death of Donovan. Took his body to Clearing Station.",
         "uncertain": false
       },
       {
-        "text": "1 Went for t of our type ations though had them uw’ ECA Co cat. Washed 1€ clothes. de dispensary Fowler ught bottle",
+        "text": "[Note: (9/20/90) It had been an 11 p.m. event each night for a single engine Jerry plane to fly over and about our area. This night a large delayed bomb was dropped as the pilot strafed our field. The only casualty was Donovan who was killed instantly. A great shock to all of us. Officer tent toppled and center pole struck my helmet on the ground near my bedroll. Fortunate to be elsewhere on the field.]",
         "uncertain": false
-      },
-      {
-        "text": "nbing by 1€ causing th of 1ovan. Took Hauteville, France--July Eating Schadler and Watov. body to aring Station.",
-        "uncertain": false
-      },
-      {
-        "text": "te: (9/20/90) It had been.m. event each night for le engine Jerry plane to ‘and about our area. t a large delayed bomb ped as the pilot strafed The only casualty was ovan who was killed ntly. A great shock to;. Officer tent toppled and 2x pole struck my helmet on sround near my bedroll. unate to be elsewhere on July 12, 1944. Bomb crater. Donovan was ield.] instantly killed here.",
-        "uncertain": true
       }
     ],
     "plate": false,
-    "words": 117,
-    "uncertain": 2
+    "words": 120,
+    "uncertain": 0,
+    "checked": true
   },
   {
     "id": 8477,
@@ -3697,8 +3689,8 @@
     "photos": [],
     "paras": [
       {
-        "text": "8 ae: Sat with Bob Brown to watch boxing match. Hot today--no appetite. vie Sun Valley Serenade. Half moon is beautiful. Richardson and the five oth hers left for states one month ago today.",
-        "uncertain": true
+        "text": "8/17 Sat with Bob Brown to watch boxing match. Hot today--no appetite. Movie Sun Valley Serenade. Half moon is beautiful. Richardson and the five others left for states one month ago today.",
+        "uncertain": false
       },
       {
         "text": "8/18 Put some clothes in Val Pac to relieve congestion in bed (bunk). Made out customs declaration. Saw Major Fink and talked. Four more days of this miserable trip and then perhaps a leave at home. Makes me wonder about the future. Possible post graduate work?",
@@ -3713,7 +3705,7 @@
         "uncertain": false
       },
       {
-        "text": "8/21 Packed up. First sight of shore around 0900. Using binoculars. Buoys appeared way out. Watched Virginia shore for a long time. Band at pier. Moved out fairly quickly to Camp Patrick Henry. Good steak dinner. Milk tasted so good. Shower & cotton uniform a big relief. Val Pac had arrived fairly early. Tried for 2% hr. to call home but had to give up. Warm night. Few mosquitoes. Crickets and tree toads.",
+        "text": "8/21 Packed up. First sight of shore around 0900. Using binoculars. Buoys appeared way out. Watched Virginia shore for a long time. Band at pier. Moved out fairly quickly to Camp Patrick Henry. Good steak dinner. Milk tasted so good. Shower & cotton uniform a big relief. Val Pac had arrived fairly early. Tried for 2½ hr. to call home but had to give up. Warm night. Few mosquitoes. Crickets and tree toads.",
         "uncertain": false
       },
       {
@@ -3722,40 +3714,8 @@
       }
     ],
     "plate": false,
-    "words": 246,
-    "uncertain": 1
-  },
-  {
-    "id": 8557,
-    "photos": [],
-    "paras": [
-      {
-        "text": "8/17 Sat with Bob Brown to watch boxing match. Hot today--no appetite. ante ne Valley Serenade. Half moon is beautiful. Ric! jhardson and the five s left for states one month ago today.",
-        "uncertain": true
-      },
-      {
-        "text": "iy Put some clothes in Val Pac to relieve congestion in bed (bunk). Made customs declaration. Saw Major Fink and talked. Four more days of this miserable trip and then perhaps a leave at home. Makes me wonder about tk future. Possible post graduate work?",
-        "uncertain": true
-      },
-      {
-        "text": "8/19 Played bridge for a couple of hours in a.m. Started sun bath on forwa deck. Interrupted for short arm and physicals. Sat on box just outside promenade deck in afternoon. Turned in name and home address for leave data.",
-        "uncertain": false
-      },
-      {
-        "text": "8/20 Read all a.m. Started sun bath o n forward deck. Interrupted this tin for swabbing. Took shower and slept. Movie Cinderai la Jane--able to both | and hear! Last night on ship. Hot.",
-        "uncertain": true
-      },
-      {
-        "text": "8/21 Packed up. First sight of shore around 0900. Using binoculars. Bu appeared way out. Watched Virginia shore for a long time. Band at pier. Moved out fairly quickly to Camp Patrick Henry. Good steak dinner. Mill tasted so good. Shower & cotton uniform a big re’ lief, Val Pac had arrive fairly early. Tried for 2% hr. to call home put had to give up. Warm nigt Few mosqui toes. Crickets and tree toads.",
-        "uncertain": false
-      },
-      {
-        "text": "8/22 It was a question whether my lack of p' ints would require further During terminal leave this did not occur.",
-        "uncertain": true
-      }
-    ],
-    "plate": false,
-    "words": 248,
-    "uncertain": 7
+    "words": 244,
+    "uncertain": 0,
+    "checked": true
   }
 ]
