@@ -777,6 +777,39 @@
     "uncertain": 1
   },
   {
+    "id": 8481,
+    "photos": [
+      {
+        "file": "8481-01.svg",
+        "caption": "Wrecked convoy of German medical supplies on road near Sartilly, France. Salvaged chest, adhesive tape, etc.",
+        "sensitive": false,
+        "checked": true
+      }
+    ],
+    "paras": [
+      {
+        "text": "8/1 Led off convoy at 1:30. Picked up man at intersection with compound fracture of both legs from mine explosion. Convoy slowed by traffic. Given wine and cognac by farmer. No foxhole. Headache.",
+        "uncertain": false
+      },
+      {
+        "text": "8/2 Moved out at 10:30 leading convoy & mistake in turns taking us thru’ Granville. Was best road to area below Sartilly. G. [Granville] a swell city on coast. People waving and throwing flowers. Sick call in afternoon. Abandoned Jerry Medical equipment along road – picked up chest, etc. Out for rations point in p.m. Foxholes already dug. Bad night. Up for two patients & slept two hours. Bombing & strafing Avranches. Bought bottle red wine.",
+        "uncertain": false
+      },
+      {
+        "text": "[This was the night when I gave approval to an American Officer to park his truck next to our Headquarters tent. He had brought an enlisted man for treatment of a carbuncle on his neck. After incision of the carbuncle the visitors spent the night with me in my foxhole while shells flew over head. It was not until morning when the officer admitted that his truck was loaded with ammunition.]",
+        "uncertain": false
+      },
+      {
+        "text": "8/3 Called out at six on emergency. Wild ride – treated Jerry prisoners and finally reached site of bombing. Two trucks of ammo. 4 dead. Sick call. Dug new foxhole in afternoon & then orders to move. Took bath. Official war photographer gave bottle red wine. To area beyond Avranches. Used Hedrick f.h. [foxhole] & Rowley slept with me after shell 300 yds off.",
+        "uncertain": false
+      }
+    ],
+    "plate": false,
+    "words": 244,
+    "uncertain": 0,
+    "checked": true
+  },
+  {
     "id": 8482,
     "photos": [
       {
@@ -791,10 +824,6 @@
       }
     ],
     "paras": [
-      {
-        "text": "photographer gave bottle red wine. To area beyond Avranches. Used Hedrick f.h. [foxhole] & Rowley slept with me after shell 300 yds off.",
-        "uncertain": false
-      },
       {
         "text": "8/4 — Slept well surprisingly enough. Sick call to Sartilly region & slowed by convoys on return. Sat in sun during afternoon to answer letters & read. Planes at 2300 & another bomb across road. Guard (Fields) in f.h. [foxhole] with me. Slept after 2 a.m.",
         "uncertain": false
@@ -817,7 +846,7 @@
       }
     ],
     "plate": false,
-    "words": 253,
+    "words": 230,
     "uncertain": 3
   },
   {
